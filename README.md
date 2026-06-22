@@ -30,7 +30,8 @@ Before deploying the mirror volume, the newly added virtual disks were brought o
 ### 2. Creating the RAID 1 (Mirrored) Volume
 A new Mirrored Volume was provisioned across both independent virtual drives. This ensures synchronous data replication; every write operation is executed on both disks simultaneously.
 
-`<img width="1117" height="594" alt="image" src="https://github.com/user-attachments/assets/3d3608e7-d283-4dc1-a518-bedf844aaa69" />
+`<img width="1366" height="727" alt="WhatsApp Image 2026-06-16 at 7 52 03 PM" src="https://github.com/user-attachments/assets/129598e8-71cc-413f-8efa-43637b1a1db2" />
+
 `
 
 ---
@@ -40,7 +41,8 @@ A new Mirrored Volume was provisioned across both independent virtual drives. Th
 ### 1. Simulating the Disk Failure
 To test the architecture's resilience, one of the active disks in the RAID 1 array was forcefully disconnected (simulating a physical drive burnout or cable failure), shifting its status to **Missing / Offline**.
 
-`<img width="1110" height="589" alt="image" src="https://github.com/user-attachments/assets/91fa78f1-ac7f-4f35-95a1-f1679b21e87f" />
+`<img width="1366" height="725" alt="WhatsApp Image 2026-06-16 at 8 05 35 PM" src="https://github.com/user-attachments/assets/b9ea10f2-46af-4ce5-aad1-9c1e40dd2cc2" />
+
 `
 
 ### 2. System Behavior & Integrity Check
@@ -54,7 +56,8 @@ Once a replacement drive was provisioned, the mirror was successfully rebuilt by
 ## Bonus: Forensic Data Recovery Analysis
 As part of the systems administration scope, a scenario involving accidental data erasure on a storage partition was analyzed. Using advanced data recovery utilities, a deep sector scan was performed to safely extract and restore lost directory trees.
 
-`<img width="1115" height="597" alt="image" src="https://github.com/user-attachments/assets/a980bba0-d75e-4ac5-93b1-1d5b2ef13e48" />
+`<img width="1366" height="731" alt="WhatsApp Image 2026-06-16 at 8 11 44 PM" src="https://github.com/user-attachments/assets/4a669b94-6d4c-4fc2-952e-d4a401df2efb" />
+
 `
 
 * **Key Takeaway:** Understanding file system structures (NTFS/FAT32) allows IT Administrators to mitigate human errors and execute emergency data salvage protocols effectively.
