@@ -23,7 +23,8 @@ Additionally, this repository includes an advanced data recovery analysis utiliz
 Before deploying the mirror volume, the newly added virtual disks were brought online and initialized within the Windows Server Disk Management utility.
 * **Partition Style:** GPT / MBR initialization based on server standards.
 
-`<img width="1102" height="586" alt="image" src="https://github.com/user-attachments/assets/e0f2a803-f869-473d-a757-514751ad03a1" />
+`<img width="1366" height="727" alt="WhatsApp Image 2026-06-16 at 7 51 18 PM" src="https://github.com/user-attachments/assets/0940165a-f218-4218-b58d-97f0ae2becf8" />
+
 `
 
 ### 2. Creating the RAID 1 (Mirrored) Volume
